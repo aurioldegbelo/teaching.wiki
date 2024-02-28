@@ -1,4 +1,4 @@
-Welcome to this overview page on courses and thesis topics by .
+Welcome to this overview page on courses and thesis topics by [Auriol Degbelo](https://sites.google.com/site/aurioldegbelo/).
 
 ## Thesis Topics
 
