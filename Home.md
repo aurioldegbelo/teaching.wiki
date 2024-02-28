@@ -20,7 +20,7 @@ Current open topics for Bachelor and Master theses can be found here.
 
 ## Summer Semester 2024
 
-Webbasierte Karten, SoSe 2024
+[Webbasierte Karten, SoSe 2024](https://github.com/aurioldegbelo/teaching/blob/main/2024/SoSe/readme.md)
 
 Räumliche Informationssuche, SoSe 2024
 
