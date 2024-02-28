@@ -1,5 +1,12 @@
-* Welcome to the test-site wiki!
+Welcome to this overview page on courses and thesis topics by Auriol Degbelo
 
-This is a [abc](https://google.com)
+## Thesis Topics
 
-[1911.01097.pdf](https://github.com/aurioldegbelo/test-site/files/14433368/1911.01097.pdf)
+Current open topics for Bachelor and Master theses can be found here.
+
+## Summer Semester 2024
+
+Webkarten, SoSe 2024
+
+Räumliche Informationssuche, SoSe 2024
+
