@@ -1,1 +1,1 @@
-Auriol Degbelo | Chair of Geoinformatics | TU Dresden``
+Auriol Degbelo | Chair of Geoinformatics | TU Dresden
