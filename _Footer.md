@@ -1,1 +1,1 @@
-This is an example of footer
+Auriol Degbelo | Chair of Geoinformatics | TU Dresden
